@@ -5,7 +5,7 @@ import json, os, pathlib, re, urllib.parse, urllib.request, urllib.error, time
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DEST=ROOT/"data/latest.json"
 QUERIES=["SLAM","visual inertial SLAM","LiDAR inertial odometry mapping","multi sensor calibration SLAM","dynamic semantic SLAM","Gaussian SLAM","mine robot localization mapping","radar SLAM","同步定位与地图构建","激光惯性 SLAM","视觉 SLAM","矿山 定位 建图"]
-PAT=re.compile(r"\\bslam\\b|\\bodometry\\b|localization and mapping|simultaneous localization|同步定位|即时定位|建图|里程计|组合定位",re.I)
+PAT=re.compile(r"\bslam\b|\bodometry\b|localization and mapping|simultaneous localization|同步定位|即时定位|建图|里程计|组合定位",re.I)
 def classify(s):
  s=s.lower()
  if any(t in s for t in ["radar","毫米波"]):return "雷达SLAM"
@@ -30,7 +30,7 @@ def record(w):
  title=(w.get("title") or "").strip();wid=(w.get("id") or "").split("/")[-1]
  if not title or not PAT.search(title) or not wid:return None
  date=w.get("publication_date") or ""
- if not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}",date):return None
+ if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):return None
  loc=w.get("primary_location") or {};source=loc.get("source") or {}
  link=w.get("doi") or loc.get("landing_page_url") or w.get("id")
  if not isinstance(link,str) or not link.startswith("https://"):return None
@@ -63,6 +63,6 @@ def main():
  papers=sorted(byid.values(),key=lambda p:(p.get("date",""),p.get("citation_count",0)),reverse=True)[:600]
  payload={"updated_at":now.isoformat(),"count":len(papers),"source_queries_ok":ok,"partial":bool(errors),"errors":errors,"papers":papers}
  DEST.parent.mkdir(exist_ok=True,parents=True)
- DEST.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+ DEST.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(f"Indexed {len(papers)} records; success={len(ok)}, errors={len(errors)}")
 if __name__=="__main__":main()
