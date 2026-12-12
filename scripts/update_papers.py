@@ -29,8 +29,10 @@ def query_openalex(q,since):
 def record(w):
  title=(w.get("title") or "").strip();wid=(w.get("id") or "").split("/")[-1]
  if not title or not PAT.search(title) or not wid:return None
+ if re.search(r"grand slam|tennis|baseball|football",title,re.I) and not re.search(r"robot|localiz|mapping|lidar|navigation|odometr|惯性|建图",title,re.I):return None
  date=w.get("publication_date") or ""
  if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):return None
+ if date>dt.datetime.now(dt.timezone.utc).date().isoformat():return None
  loc=w.get("primary_location") or {};source=loc.get("source") or {}
  link=w.get("doi") or loc.get("landing_page_url") or w.get("id")
  if not isinstance(link,str) or not link.startswith("https://"):return None
@@ -49,7 +51,7 @@ def record(w):
 def main():
  now=dt.datetime.now(dt.timezone.utc);since=(now-dt.timedelta(days=180)).date().isoformat()
  old=json.loads(DEST.read_text(encoding="utf-8")) if DEST.exists() else {}
- byid={p["openalex_id"]:p for p in old.get("papers",[]) if p.get("openalex_id")}
+ byid={p["openalex_id"]:p for p in old.get("papers",[]) if p.get("openalex_id") and p.get("date","")<=now.date().isoformat() and not re.search(r"grand slam|tennis",p.get("title",""),re.I)}
  ok=[];errors=[]
  for q in QUERIES:
   try:
