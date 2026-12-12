@@ -21,7 +21,7 @@ def scenes(s):
   if any(x in t for x in terms):out.append(n)
  return out
 def query_openalex(q,since):
- params={"search":q,"filter":"from_publication_date:"+since+",type:article","per_page":25,"sort":"-publication_date"}
+ params={"search":q,"filter":"from_publication_date:"+since+",type:article","per_page":25,"sort":"publication_date:desc"}
  if os.getenv("OPENALEX_API_KEY"):params["api_key"]=os.getenv("OPENALEX_API_KEY")
  if os.getenv("OPENALEX_EMAIL"):params["mailto"]=os.getenv("OPENALEX_EMAIL")
  req=urllib.request.Request("https://api.openalex.org/works?"+urllib.parse.urlencode(params),headers={"Accept":"application/json","User-Agent":"SLAMAtlas/1.0 research literature index"})
@@ -57,6 +57,7 @@ def main():
     p=record(w)
     if p:byid[p["openalex_id"]]=p
    ok.append(q)
+  except urllib.error.HTTPError as e:errors.append(q+": HTTP "+str(e.code)+" "+e.read(400).decode("utf-8","replace"))
   except (urllib.error.URLError,TimeoutError,ValueError,KeyError) as e:errors.append(q+": "+str(e)[:160])
   time.sleep(.25)
  if not ok:raise SystemExit("All OpenAlex queries failed: "+"; ".join(errors))
