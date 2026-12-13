@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:49:42.232302+00:00",
+  "updated_at": "2026-12-13T15:56:45.534120+00:00",
   "count": 9,
   "source_queries_ok": [
     "SLAM",
@@ -27,7 +27,7 @@
       "category": "综述",
       "level": "每日新收录 · 待人工精读",
       "link": "https://doi.org/10.3390/s26247852",
-      "pdf": null,
+      "pdf": "https://www.mdpi.com/1424-8220/26/24/7852/pdf",
       "arxiv": null,
       "code": null,
       "take": "自动收录的文献元数据，尚未进行论文正文审读。",
