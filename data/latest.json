@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:57:32.190121+00:00",
+  "updated_at": "2026-12-15T21:37:55.231298+00:00",
   "count": 9,
   "source_queries_ok": [
     "SLAM",
@@ -49,7 +49,7 @@
       "category": "语义动态",
       "level": "每日新收录 · 待人工精读",
       "link": "https://doi.org/10.1088/2631-8695/aecd4a",
-      "pdf": "https://iopscience.iop.org/article/10.1088/2631-8695/aecd4a/pdf",
+      "pdf": null,
       "arxiv": null,
       "code": null,
       "take": "自动收录的文献元数据，尚未进行论文正文审读。",
