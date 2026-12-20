@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T07:51:32.915197+00:00",
-  "count": 14,
+  "updated_at": "2026-12-20T08:04:49.689264+00:00",
+  "count": 16,
   "source_queries_ok": [
     "SLAM",
     "visual inertial SLAM",
@@ -18,6 +18,52 @@
   "partial": false,
   "errors": [],
   "papers": [
+    {
+      "short": "RGB-D Visual SLAM for Indoor Scenarios with Weak Texture and Larg",
+      "title": "RGB-D Visual SLAM for Indoor Scenarios with Weak Texture and Large Scale",
+      "year": 2026,
+      "date": "2026-12-18",
+      "venue": "Sensors",
+      "category": "视觉SLAM",
+      "level": "每日新收录 · 待人工精读",
+      "link": "https://doi.org/10.3390/s26248014",
+      "pdf": null,
+      "arxiv": null,
+      "code": null,
+      "take": "自动收录的文献元数据，尚未进行论文正文审读。",
+      "why": "请核对创新点、实验数据和适用性。",
+      "scenarios": [],
+      "kind": "研究论文（自动检索）",
+      "language": "英文",
+      "linkVerified": false,
+      "openalex_id": "W4385376871",
+      "doi": "https://doi.org/10.3390/s26248014",
+      "citation_count": 0
+    },
+    {
+      "short": "IMU-Free Visual-LiDAR 3D Gaussian SLAM for UAV Inspection of Larg",
+      "title": "IMU-Free Visual-LiDAR 3D Gaussian SLAM for UAV Inspection of Large Cable-Supported Bridges",
+      "year": 2026,
+      "date": "2026-12-17",
+      "venue": "Drones",
+      "category": "3D Gaussian",
+      "level": "每日新收录 · 待人工精读",
+      "link": "https://doi.org/10.3390/drones10120937",
+      "pdf": null,
+      "arxiv": null,
+      "code": null,
+      "take": "自动收录的文献元数据，尚未进行论文正文审读。",
+      "why": "请核对创新点、实验数据和适用性。",
+      "scenarios": [
+        "无人机"
+      ],
+      "kind": "研究论文（自动检索）",
+      "language": "英文",
+      "linkVerified": false,
+      "openalex_id": "W7252948935",
+      "doi": "https://doi.org/10.3390/drones10120937",
+      "citation_count": 0
+    },
     {
       "short": "Real time visual SLAM in dynamic environments using enhanced obje",
       "title": "Real time visual SLAM in dynamic environments using enhanced object detection",
