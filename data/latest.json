@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T08:04:49.689264+00:00",
-  "count": 16,
+  "updated_at": "2026-12-21T08:50:12.770717+00:00",
+  "count": 17,
   "source_queries_ok": [
     "SLAM",
     "visual inertial SLAM",
@@ -19,6 +19,28 @@
   "errors": [],
   "papers": [
     {
+      "short": "Stereo Object Detection-Based Visual SLAM Using Event Cameras",
+      "title": "Stereo Object Detection-Based Visual SLAM Using Event Cameras",
+      "year": 2026,
+      "date": "2026-12-20",
+      "venue": "Journal of Robotics and Mechatronics",
+      "category": "视觉SLAM",
+      "level": "每日新收录 · 待人工精读",
+      "link": "https://doi.org/10.20965/jrm.2026.p1605",
+      "pdf": null,
+      "arxiv": null,
+      "code": null,
+      "take": "自动收录的文献元数据，尚未进行论文正文审读。",
+      "why": "请核对创新点、实验数据和适用性。",
+      "scenarios": [],
+      "kind": "研究论文（自动检索）",
+      "language": "英文",
+      "linkVerified": false,
+      "openalex_id": "W7252989224",
+      "doi": "https://doi.org/10.20965/jrm.2026.p1605",
+      "citation_count": 0
+    },
+    {
       "short": "RGB-D Visual SLAM for Indoor Scenarios with Weak Texture and Larg",
       "title": "RGB-D Visual SLAM for Indoor Scenarios with Weak Texture and Large Scale",
       "year": 2026,
@@ -27,7 +49,7 @@
       "category": "视觉SLAM",
       "level": "每日新收录 · 待人工精读",
       "link": "https://doi.org/10.3390/s26248014",
-      "pdf": null,
+      "pdf": "https://www.mdpi.com/1424-8220/26/24/8014/pdf",
       "arxiv": null,
       "code": null,
       "take": "自动收录的文献元数据，尚未进行论文正文审读。",
