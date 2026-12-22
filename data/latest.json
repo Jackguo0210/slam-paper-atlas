@@ -1,22 +1,23 @@
 {
-  "updated_at": "2026-12-21T08:50:12.770717+00:00",
+  "updated_at": "2026-12-22T08:50:45.620351+00:00",
   "count": 17,
   "source_queries_ok": [
     "SLAM",
-    "visual inertial SLAM",
-    "LiDAR inertial odometry mapping",
-    "multi sensor calibration SLAM",
     "dynamic semantic SLAM",
     "Gaussian SLAM",
     "mine robot localization mapping",
     "radar SLAM",
-    "同步定位与地图构建",
-    "激光惯性 SLAM",
     "视觉 SLAM",
     "矿山 定位 建图"
   ],
-  "partial": false,
-  "errors": [],
+  "partial": true,
+  "errors": [
+    "visual inertial SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 11s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":11}",
+    "LiDAR inertial odometry mapping: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 13s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":13}",
+    "multi sensor calibration SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 14s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":14}",
+    "同步定位与地图构建: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 11s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":11}",
+    "激光惯性 SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 15s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":15}"
+  ],
   "papers": [
     {
       "short": "Stereo Object Detection-Based Visual SLAM Using Event Cameras",
