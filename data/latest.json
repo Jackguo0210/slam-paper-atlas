@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-22T08:50:45.620351+00:00",
-  "count": 17,
+  "updated_at": "2026-12-23T08:45:20.599257+00:00",
+  "count": 18,
   "source_queries_ok": [
     "SLAM",
-    "dynamic semantic SLAM",
+    "visual inertial SLAM",
     "Gaussian SLAM",
-    "mine robot localization mapping",
-    "radar SLAM",
-    "视觉 SLAM",
-    "矿山 定位 建图"
+    "同步定位与地图构建",
+    "视觉 SLAM"
   ],
   "partial": true,
   "errors": [
-    "visual inertial SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 11s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":11}",
     "LiDAR inertial odometry mapping: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 13s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":13}",
-    "multi sensor calibration SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 14s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":14}",
-    "同步定位与地图构建: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 11s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":11}",
-    "激光惯性 SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 15s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":15}"
+    "multi sensor calibration SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 10s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":10}",
+    "dynamic semantic SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 15s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":15}",
+    "mine robot localization mapping: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 10s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":10}",
+    "radar SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 13s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":13}",
+    "激光惯性 SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 11s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":11}",
+    "矿山 定位 建图: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 14s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":14}"
   ],
   "papers": [
     {
@@ -129,6 +129,28 @@
       "linkVerified": false,
       "openalex_id": "W7252570851",
       "doi": "https://doi.org/10.13052/jcsm2245-1439.15612",
+      "citation_count": 0
+    },
+    {
+      "short": "Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertia",
+      "title": "Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments",
+      "year": 2026,
+      "date": "2026-12-15",
+      "venue": "IEEE Robotics and Automation Letters",
+      "category": "语义动态",
+      "level": "每日新收录 · 待人工精读",
+      "link": "https://doi.org/10.1109/lra.2026.3763496",
+      "pdf": "https://arxiv.org/pdf/2612.20116",
+      "arxiv": null,
+      "code": null,
+      "take": "自动收录的文献元数据，尚未进行论文正文审读。",
+      "why": "请核对创新点、实验数据和适用性。",
+      "scenarios": [],
+      "kind": "研究论文（自动检索）",
+      "language": "英文",
+      "linkVerified": false,
+      "openalex_id": "W7251864051",
+      "doi": "https://doi.org/10.1109/lra.2026.3763496",
       "citation_count": 0
     },
     {
