@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-25T08:58:04.209044+00:00",
+  "updated_at": "2026-12-26T08:37:31.033610+00:00",
   "count": 24,
   "source_queries_ok": [
-    "Gaussian SLAM",
-    "视觉 SLAM"
+    "视觉 SLAM",
+    "矿山 定位 建图"
   ],
   "partial": true,
   "errors": [
-    "SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 34s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":34}",
-    "visual inertial SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 33s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":33}",
-    "LiDAR inertial odometry mapping: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 35s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":35}",
-    "multi sensor calibration SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 35s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":35}",
-    "dynamic semantic SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 36s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":36}",
-    "mine robot localization mapping: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 37s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":37}",
-    "radar SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 36s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":36}",
+    "SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 39s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":39}",
+    "visual inertial SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 30s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":30}",
+    "LiDAR inertial odometry mapping: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 36s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":36}",
+    "multi sensor calibration SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 33s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":33}",
+    "dynamic semantic SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 34s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":34}",
+    "Gaussian SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 40s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":40}",
+    "mine robot localization mapping: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 32s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":32}",
+    "radar SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 30s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":30}",
     "同步定位与地图构建: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 33s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":33}",
-    "激光惯性 SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 37s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":37}",
-    "矿山 定位 建图: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 34s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":34}"
+    "激光惯性 SLAM: HTTP 429 {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 35s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":35}"
   ],
   "papers": [
     {
